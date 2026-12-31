@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 300px; margin: 16px; font: 14px system-ui, sans-serif; }
+  ul { list-style: none; padding: 0; }
+  li { display: flex; gap: 8px; margin-bottom: 6px; }
+  li span { flex: 1; }
+  input, button { font: inherit; padding: 5px; }
+  label { display: block; margin-bottom: 8px; }
+  label input { box-sizing: border-box; width: 100%; }
+</style>
+<ul id="list"></ul>
+<p id="spare"></p>
+<label>Website <input id="site" placeholder="instagram.com"></label>
+<label>Minutes per day <input id="limit" type="number" min="1" max="1440" value="30"></label>
+<label><span id="pinLabel">PIN</span> <input id="pin" type="password" autocomplete="off"></label>
+<button id="save">Add or update site</button>
+<p id="msg" role="status">To remove a site, type your PIN, then press Remove.</p>
+<script src="popup.js"></script>

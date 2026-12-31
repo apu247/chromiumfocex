@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Lock",
+  "version": "2.0",
+  "description": "Daily time limit for each site you choose, protected by a PIN.",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Focus Lock" },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["content.js"],
+    "run_at": "document_start"
+  }]
+}
