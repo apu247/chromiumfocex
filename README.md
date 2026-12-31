@@ -14,6 +14,14 @@ The goal is simple: make it harder to bypass your own restrictions when you feel
 
 ---
 
+## Screenshots
+
+<img width="1272" height="607" alt="image" src="https://github.com/user-attachments/assets/ebb45388-cd7c-4b30-860c-6e6e67a8297c" />
+<img width="424" height="239" alt="image" src="https://github.com/user-attachments/assets/91dd1724-1098-4e90-9f9c-9227f7cdc173" />
+<img width="398" height="409" alt="image" src="https://github.com/user-attachments/assets/dc351aa0-b17c-4f69-ab3f-c1386cda01e8" />
+
+
+
 ## Installation
 
 ### 1. Standard Installation
